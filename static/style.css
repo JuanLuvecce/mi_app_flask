@@ -1,0 +1,29 @@
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    margin-top: 50px;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.boton {
+    padding: 40px;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    width: 120px;
+    text-align: center;
+}
+
+.ejercicio1 {
+    background-color: purple;
+}
+
+.ejercicio2 {
+    background-color: yellowgreen;
+}
