@@ -209,3 +209,14 @@ Aunque esta solución es útil para comprender la lógica inicial de un inicio d
 - Documentación de sesiones de Flask: https://flask.palletsprojects.com/en/stable/quickstart/#sessions
 - Documentación de seguridad de contraseñas de Werkzeug: https://werkzeug.palletsprojects.com/en/stable/utils/#werkzeug.security.generate_password_hash
 - Repositorio analizado: https://github.com/JuanLuvecce/mi_app_flask
+
+
+## 11. Observaciones adicionales del código fuente
+
+Durante la revisión también se detectaron detalles estructurales que conviene considerar al interpretar el comportamiento real:
+
+- El archivo `app.py` contiene dos bloques completos de implementación Flask. El primero ejecuta `app.run(debug=True)` antes de que aparezca el segundo bloque. En una ejecución normal, el servidor se inicia desde la primera implementación y no llega a ejecutar las definiciones posteriores.
+- La plantilla `templates/ejercicio2.html` también contiene dos estructuras HTML completas. En el primer formulario el campo se llama `contrasena`; en el segundo, `contraseña` (con ñ). La primera implementación de la ruta del servidor lee `request.form['contrasena']`. Por eso, el segundo formulario no coincide con el nombre de campo esperado y podría producir un error al procesar el POST.
+- La aplicación inicia con `debug=True`. Esta opción sirve para desarrollo, pero no debe utilizarse en un despliegue de producción.
+
+Estas observaciones refuerzan que el ejercicio es una demostración inicial y que, antes de utilizarlo como sistema real, se debería mantener una sola implementación, un solo formulario coherente y una configuración de ejecución segura.
