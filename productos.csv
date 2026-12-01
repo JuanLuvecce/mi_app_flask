@@ -1,0 +1,17 @@
+producto,categoria,marca,precio,valoracion,popularidad
+Notebook Lenovo IdeaPad,Notebook,Lenovo,549990,4.5,88
+Notebook HP 15,Notebook,HP,579990,4.3,82
+Notebook Asus VivoBook,Notebook,Asus,599990,4.4,84
+Notebook Acer Aspire,Notebook,Acer,519990,4.2,79
+Smartphone Samsung Galaxy,Smartphone,Samsung,329990,4.6,93
+Smartphone Motorola G,Smartphone,Motorola,219990,4.3,86
+Smartphone Xiaomi Redmi,Smartphone,Xiaomi,249990,4.5,90
+Audifonos Sony Bluetooth,Audifonos,Sony,79990,4.7,91
+Audifonos JBL Tune,Audifonos,JBL,49990,4.4,89
+Audifonos Xiaomi Buds,Audifonos,Xiaomi,39990,4.2,83
+Teclado Logitech Inalambrico,Periferico,Logitech,29990,4.5,87
+Mouse Logitech Gamer,Periferico,Logitech,24990,4.6,92
+Monitor Samsung 24,Monitor,Samsung,129990,4.5,85
+Monitor LG 24,Monitor,LG,139990,4.4,81
+Tablet Samsung A,Tablet,Samsung,189990,4.3,80
+Tablet Lenovo M,Tablet,Lenovo,169990,4.2,76
